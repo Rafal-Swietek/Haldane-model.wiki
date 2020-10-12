@@ -1,1 +1,0 @@
-This program describes a common model for topological insulators without spin interaction. To begin with, a topological insulator differs from a common insulator with the existence of edge states in the normally open band gap. Such points exist always in pairs (due to the Fermion double theorem) and they 
